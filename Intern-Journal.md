@@ -33,6 +33,22 @@ This guide will help you set up a development environment on a new computer. It 
         git config --global user.name "Your Name"
         git config --global user.email "your@email.com"
 
+3. Python
+* What is it?
+> Python is a programing language. You use it to build scripts, apps, and automation.
+* Why do I use it?
+> Easy to learn
+> Use for APIS, data, DevOps tools
+* How to install it:
+> Go to: https://www.python.org/downloads/
+> Download the latest version
+> During installation, check the box that says "Add Python to PATH"
+> Open a terminal and type:
+   python --version 
+  You should see something like: Python 3.12.1
+4. Node.js 
+* What is it?
+> Node.js lets you run JavaScript outside the browser, like on a server or for tools. 
 
 
 Week 3: Programming Basics
