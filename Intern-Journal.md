@@ -49,6 +49,20 @@ This guide will help you set up a development environment on a new computer. It 
 4. Node.js 
 * What is it?
 > Node.js lets you run JavaScript outside the browser, like on a server or for tools. 
+* Why do I use it?
+> To run JavaScript tools
+> To install packages using npm (Node Package Manager)
+* How to install it:
+1. Go to: https://nodejs.org/
+2. Download the LTS version (Long Term Support)
+3. Open the installer and follow the instructions
+4. After installation, check it with:
+   node --version
+   npm --version
+
+
+
+
 
 
 Week 3: Programming Basics
