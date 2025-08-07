@@ -14,11 +14,24 @@ This guide will help you set up a development environment on a new computer. It 
     3. Open the download file and follow the steps to install
     4. Open VS Code after installation
     5. Install useful extensions:
-      * 
-***
-
-  
-
+        * Python
+        * Docker
+2. Git
+* What is it?
+> Git is a version control system. It helps you track changes in your code and work with GitHub
+* Why do I use it?
+ > To save code history
+ > To work with GitHub (push/pull code)
+ > To collaborate with others
+* How to install it:
+    1. Go to: https://git-scm.com/
+    2. Click Download for your OS
+    3. Open the installer and click Next (default options are OK)
+    4. After installing, open a terminal or command prompt
+    5. Type: git --version to check if it works
+    6. Set your name and email (only the first time):
+        git config --global user.name "Your Name"
+        git config --global user.email "your@email.com"
 
 
 
