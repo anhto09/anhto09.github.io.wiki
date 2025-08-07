@@ -57,8 +57,10 @@ This guide will help you set up a development environment on a new computer. It 
 2. Download the LTS version (Long Term Support)
 3. Open the installer and follow the instructions
 4. After installation, check it with:
-       node --version
-       npm --version
+       `` node --version
+        ``npm --version
+
+
 
 
 
