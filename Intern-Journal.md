@@ -10,7 +10,9 @@ Command Line
 > It has extensions (like Git, Docker, Python support)
 > It's lightweight and easy to use
 * How to install it:
-1. 1. 
+    1. Go to: https://code.visualstudio.com/
+    2. 
+
 
 Week 3: Programming Basics
 
