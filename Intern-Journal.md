@@ -132,7 +132,7 @@ And the API replies with the data.
 * * Python + Requests - Used in a script to get data from APIs and save it.
 * * JSON - The format data usually comes in from an API
 * **Example: SpaceX API Project:**
-**Task**: Get information about the latest 5 SpaceX launches.
+1. **Task**: Get information about the latest 5 SpaceX launches.
 
 
 Week 7: DevOps (Docker, CI/CD)
