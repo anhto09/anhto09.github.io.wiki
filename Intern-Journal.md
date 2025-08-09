@@ -87,8 +87,8 @@ Part B: Databases & SQL
 4. WHERE: Filter specific rows
 5. UPDATE: Change existing data
 6. DELETE: Remove data from a table 
-* Example from My "Book Library" Project
-Create a table:
+* Example from My "Book Library" Project:
+a. Create a table:
 
 > CREATE TABLE books ( id INTEGER PRIMARY KEY, 
                     title TEXT,
@@ -96,16 +96,16 @@ Create a table:
                     year INTEGER
                      );
 
-Insert books:
+b. Insert books:
 
 > INSERT INTO books( title, author, year)
 VALUES ('The Alchemist', 'Paulo Coelho', 1988)
 
-View all books:
+c. View all books:
 
 > SELECT* FROM books;
 
-Find books by author:
+d. Find books by author:
 
 > SELECT * FROM books
 WHERE author = 'Paulo Coelho';
