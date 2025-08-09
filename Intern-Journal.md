@@ -94,11 +94,12 @@ CREATE TABLE books ( id INTEGER PRIMARY KEY,
                     author TEXT,
                     year INTEGER
                      );
-* Cloud Computing lets us rent powerful computers and storage through the internet.
-* We used CLI tools to interact with Azure and AWS.
-* Databases store and organize data.
-* SQL helps us add, view, and manage that data.
-* The "Book Library" project helped practice using SQL with real examples
+* Summary:
+Cloud Computing lets us rent powerful computers and storage through the internet.
+We used CLI tools to interact with Azure and AWS.
+Databases store and organize data.
+SQL helps us add, view, and manage that data.
+The "Book Library" project helped practice using SQL with real examples
 
 
 Week 6: APIs
