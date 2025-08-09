@@ -154,3 +154,22 @@ And the API replies with the data.
 Docker is a tool that packages your app and all its files into one container. This means it runs the same anywhere - your laptop, another computer, or the cloud.  Think of it like a box with your app and everything it needs inside. 
 
 **My Dockerfile **
+
+#Use Python base image
+FROM python:3:10
+
+#Set working directory
+WORKDIR/ app
+
+#Copy script into container
+COPY script.py
+
+#Install required libraries (if any)
+RUN pip install requests
+
+#Run the script
+CMB ["python", "script.py"]
+
+How I used it:
+
+
