@@ -62,8 +62,7 @@ This guide will help you set up a development environment on a new computer. It 
 Week 3: Programming Basics
 
 Week 4-5: Cloud & Database
-SQL & Book Library Project
-Cloud Concepts (IaaS, CLI tools)
+Part A: Cloud Computing
 1. What is Cloud Computing?
  > Cloud computing means using someone else's computers (servers) over the internet to store data or run applications - instead of using your own computer.
 *  3 Cloud Service Models:
@@ -77,7 +76,9 @@ These commands were used to interact with cloud platforms like Azure or AWS.
  * Azure CLI
  * AWS CLI
 
-2. Databases 
+Part B: Databases & SQL
+What is a Database?
+ > 
 
 Week 6: APIs
 Week 7: DevOps (Docker, CI/CD)
