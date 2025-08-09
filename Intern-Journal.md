@@ -59,8 +59,6 @@ This guide will help you set up a development environment on a new computer. It 
 4. After installation, check it with:
 * node --version
 * npm --version
-
-
 Week 3: Programming Basics
 
 Week 4-5: Cloud & Database
