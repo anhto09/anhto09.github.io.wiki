@@ -88,25 +88,26 @@ Part B: Databases & SQL
 5. UPDATE: Change existing data
 6. DELETE: Remove data from a table 
 * Example from My "Book Library" Project
-> Create a table:
-CREATE TABLE books ( id INTEGER PRIMARY KEY, 
+Create a table:
+
+> CREATE TABLE books ( id INTEGER PRIMARY KEY, 
                     title TEXT,
                     author TEXT,
                     year INTEGER
                      );
 
-> Insert books:
+Insert books:
 
-INSERT INTO books( title, author, year)
+> INSERT INTO books( title, author, year)
 VALUES ('The Alchemist', 'Paulo Coelho', 1988)
 
-> View all books:
+View all books:
 
-SELECT* FROM books;
+> SELECT* FROM books;
 
-> Find books by author:
+Find books by author:
 
-SELECT * FROM books
+> SELECT * FROM books
 WHERE author = 'Paulo Coelho';
 
 * Summary:
