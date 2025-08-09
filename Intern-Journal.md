@@ -121,5 +121,10 @@ WHERE author = 'Paulo Coelho';
 * * The "Book Library" project helped practice using SQL with real examples
 
 
-Week 6: APIs
+Week 6: APIs (Application Programing Interfaces)
+* What is an API?
+> An API lets one program talk to another. It acts like a messenger - you send a request, and it sends data back.
+Think of it like:
+`Hey SpaceX, give me the latest rocket launch info!`
+And the API replies with the data. 
 Week 7: DevOps (Docker, CI/CD)
