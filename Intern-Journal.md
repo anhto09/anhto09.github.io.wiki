@@ -80,7 +80,7 @@ Part B: Databases & SQL
 * What is a Database?
  > A database is a system that stores and organizes data.
  > SQL (Structure Query Language) is the language used to communicate with relational database
- > SQL commands I Learned:
+ * SQL commands I Learned:
 1. CREATE TABLE: Make a new table
 2. INSERT INTO: Add data to a table
 3. SELECT: View data from a table
