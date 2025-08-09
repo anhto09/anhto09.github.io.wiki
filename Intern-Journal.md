@@ -147,8 +147,10 @@ And the API replies with the data.
 > print("Launch Data:", data['date_utc'])
 
 
-* **What I learned**
 
 
+* **Week 7: DevOps - Docker and CI/CD**
+> **What is Docker?**
+Docker is a tool that packages your app and all its files into one container. This means it runs the same anywhere - your laptop, another computer, or the cloud.  Think of it like a box with your app and everything it needs inside. 
 
-Week 7: DevOps (Docker, CI/CD)
+**My Dockerfile **
