@@ -87,6 +87,16 @@ Part B: Databases & SQL
 4. WHERE: Filter specific rows
 5. UPDATE: Change existing data
 6. DELETE: Remove data from a table 
+* Example from My "Book Library" Project
+> Create a table:
+CREATE TABLE books ( id INTEGER PRIMARY KEY, 
+                     title TEXT,
+                     author TEXT,
+                     year INTEGER
+                      );
+
+
+
 
 Week 6: APIs
 Week 7: DevOps (Docker, CI/CD)
