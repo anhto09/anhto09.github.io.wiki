@@ -1,7 +1,7 @@
 # # 
-Week 1-2: Document Local Development Setup
+**Week 1-2: Document Local Development Setup**
 This guide will help you set up a development environment on a new computer. It includes the tools I used and how to install them. 
-1. VS Code (Visual Studio Code)
+**1. VS Code (Visual Studio Code)**
 * What is it?
 > VS Code is a free code editor made by Microsoft. You use it to write and edit code.
 * Why do I use it?
@@ -16,8 +16,7 @@ This guide will help you set up a development environment on a new computer. It 
     5. Install useful extensions:
         * Python
         * Docker
-2. Git
-* What is it?
+**2. What is Git?**
 > Git is a version control system. It helps you track changes in your code and work with GitHub
 * Why do I use it?
  > To save code history
@@ -33,8 +32,7 @@ This guide will help you set up a development environment on a new computer. It 
         git config --global user.name "Your Name"
         git config --global user.email "your@email.com"
 
-3. Python
-* What is it?
+**3. What is Python?**
 > Python is a programing language. You use it to build scripts, apps, and automation.
 * Why do I use it?
 > Easy to learn
@@ -46,8 +44,7 @@ This guide will help you set up a development environment on a new computer. It 
 > Open a terminal and type:
    python --version 
   You should see something like: Python 3.12.1
-4. Node.js 
-* What is it?
+**4. What is Node.js ?**
 > Node.js lets you run JavaScript outside the browser, like on a server or for tools. 
 * Why do I use it?
 > To run JavaScript tools
