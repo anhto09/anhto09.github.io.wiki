@@ -101,7 +101,7 @@ a. Create a table:
 b. Insert books:
 
 > INSERT INTO books( title, author, year)
-VALUES ('The Alchemist', 'Paulo Coelho', 1988)
+> VALUES ('The Alchemist', 'Paulo Coelho', 1988)
 
 c. View all books:
 
