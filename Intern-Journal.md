@@ -77,8 +77,16 @@ These commands were used to interact with cloud platforms like Azure or AWS.
  * AWS CLI
 
 Part B: Databases & SQL
-What is a Database?
- > 
+* What is a Database?
+ > A database is a system that stores and organizes data.
+ > SQL (Structure Query Language) is the language used to communicate with relational database
+> SQL commands I Learned:
+1. CREATE TABLE: Make a new table
+2. INSERT INTO: Add data to a table
+3. SELECT: View data from a table
+4. WHERE: Filter specific rows
+5. UPDATE: Change existing data
+6. DELETE: Remove data from a table 
 
 Week 6: APIs
 Week 7: DevOps (Docker, CI/CD)
