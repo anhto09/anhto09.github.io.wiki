@@ -94,14 +94,18 @@ CREATE TABLE books ( id INTEGER PRIMARY KEY,
                     author TEXT,
                     year INTEGER
                      );
+
 > Insert books:
+
 INSERT INTO books( title, author, year)
 VALUES ('The Alchemist', 'Paulo Coelho', 1988)
 
 > View all books:
+
 SELECT* FROM books;
 
 > Find books by author:
+
 SELECT * FROM books
 WHERE author = 'Paulo Coelho';
 
