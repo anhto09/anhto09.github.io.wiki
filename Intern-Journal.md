@@ -156,18 +156,23 @@ Docker is a tool that packages your app and all its files into one container. Th
 **My Dockerfile **
 
 #Use Python base image
+
 FROM python:3:10
 
 #Set working directory
+
 WORKDIR/ app
 
 #Copy script into container
+
 COPY script.py
 
 #Install required libraries (if any)
+
 RUN pip install requests
 
 #Run the script
+
 CMB ["python", "script.py"]
 
 How I used it:
