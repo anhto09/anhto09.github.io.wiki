@@ -74,8 +74,8 @@ Cloud Concepts (IaaS, CLI tools)
 CLI (Command Line Interface)
 Commands I Used:
 These commands were used to interact with cloud platforms like Azure or AWS.
-  1. Azure CLI
-  2. AWS CLI
+  a. Azure CLI
+  b. AWS CLI
 
 
 2. Databases 
