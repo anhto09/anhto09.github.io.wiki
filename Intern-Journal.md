@@ -1,4 +1,4 @@
-
+# # 
 Week 1-2: Document Local Development Setup
 This guide will help you set up a development environment on a new computer. It includes the tools I used and how to install them. 
 1. VS Code (Visual Studio Code)
@@ -57,14 +57,8 @@ This guide will help you set up a development environment on a new computer. It 
 2. Download the LTS version (Long Term Support)
 3. Open the installer and follow the instructions
 4. After installation, check it with:
-       `` node --version
-        ``npm --version
-
-
-
-
-
-
+      node --version
+      npm --version
 
 
 Week 3: Programming Basics
@@ -72,6 +66,21 @@ Week 3: Programming Basics
 Week 4-5: Cloud & Database
 SQL & Book Library Project
 Cloud Concepts (IaaS, CLI tools)
+1. What is Cloud Computing?
+ > Cloud computing means using someone else's computers (servers) over the internet to store data or run applications - instead of using your own computer.
+    3 Cloud Service Models:
+       a. IaaS: Infrastructure as a Service. You rent servers, storage and networking. Example: Microsoft Azure Virtual Machine
+       b. Paas: Platform as a Service. You rent everything you need to build/run apps (no need to manage servers). Examples: Google App Engine
+       c. SaaS: Software as a Service. You use software through the web. Examples: Gmail, Goole Docs, Zoom.
+
+CLI (Command Line Interface)
+Commands I Used:
+These commands were used to interact with cloud platforms like Azure or AWS.
+  1. Azure CLI
+  2. AWS CLI
+
+
+2. Databases 
 
 Week 6: APIs
 Week 7: DevOps (Docker, CI/CD)
