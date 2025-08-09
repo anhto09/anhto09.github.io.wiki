@@ -127,4 +127,12 @@ Week 6: APIs (Application Programing Interfaces)
   Think of it like:
 "Hey SpaceX, give me the latest rocket launch info!"
 And the API replies with the data. 
+Tools I Used:
+* * Postman - A tool to test APIs without writing code.
+* * Python + Requests - Used in a script to get data from APIs and save it.
+* * JSON - The format data usually comes in from an API
+Example: SpaceX API Project:
+Task: Get information about the latest 5 SpaceX launches.
+
+
 Week 7: DevOps (Docker, CI/CD)
