@@ -131,14 +131,21 @@ And the API replies with the data.
 * **Example: SpaceX API Project:**
 1. **Task**: Get information about the latest 5 SpaceX launches.
 **Python Script Example:**
+
 > import requests
+
 > import json
+
 > url = "https://api.spacexdata/com/v4/launches/latest"
+
 > response = requests.get(url)
 
 > data = response.json()
+
 > print("Mission Name:", data['name'])
+
 > print("Launch Data:", data['date_utc'])
+
 
 * **What I learned**
 
