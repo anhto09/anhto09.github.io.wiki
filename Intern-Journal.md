@@ -94,6 +94,15 @@ CREATE TABLE books ( id INTEGER PRIMARY KEY,
                     author TEXT,
                     year INTEGER
                      );
+> Insert books:
+INSERT INTO books( title, author, year)
+VALUES ('The Alchemist', 'Paulo Coelho', 1988)
+> View all books:
+SELECT* FROM books;
+> Find books by author:
+SELECT * FROM books
+WHERE author = 'Paulo Coelho';
+
 * Summary:
 Cloud Computing lets us rent powerful computers and storage through the internet.
 We used CLI tools to interact with Azure and AWS.
