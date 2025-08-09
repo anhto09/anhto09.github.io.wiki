@@ -68,7 +68,7 @@ SQL & Book Library Project
 Cloud Concepts (IaaS, CLI tools)
 1. What is Cloud Computing?
  > Cloud computing means using someone else's computers (servers) over the internet to store data or run applications - instead of using your own computer.
-    3 Cloud Service Models:
+*  3 Cloud Service Models:
        a. IaaS: Infrastructure as a Service. You rent servers, storage and networking. Example: Microsoft Azure Virtual Machine
        b. Paas: Platform as a Service. You rent everything you need to build/run apps (no need to manage servers). Examples: Google App Engine
        c. SaaS: Software as a Service. You use software through the web. Examples: Gmail, Goole Docs, Zoom.
