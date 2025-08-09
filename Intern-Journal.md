@@ -87,7 +87,9 @@ Part B: Databases & SQL
 4. WHERE: Filter specific rows
 5. UPDATE: Change existing data
 6. DELETE: Remove data from a table 
+
 * Example from My "Book Library" Project:
+
 a. Create a table:
 
 > CREATE TABLE books ( id INTEGER PRIMARY KEY, 
