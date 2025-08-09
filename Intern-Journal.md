@@ -175,6 +175,35 @@ RUN pip install requests
 
 CMB ["python", "script.py"]
 
-How I used it:
+**How I used it:**
+
+* Created a Dockerfile
+* Built an image:
+> docker build -t my-script.
+
+* Ran the container:
+> docker run my-script
+
+
+**What is CI/CD?**
+**CI/CD = Continuous integration/continuous Delivery**
+
+It's about automating the testing and deployment of code:
+* **CI**: Automatically checks your code when you push to GitHub
+* **CD**: Automatically deploys it to a server or cloud
+
+**My GitHub Actions Workflow**
+
+Here's an example Github Actions file (.github/workflows/main.yml):
+
+name: Run Script
+
+on: [push]
+
+jobs:
+  build:
+    run-on
+
+
 
 
