@@ -90,10 +90,10 @@ Part B: Databases & SQL
 * Example from My "Book Library" Project
 > Create a table:
 CREATE TABLE books ( id INTEGER PRIMARY KEY, 
-                     title TEXT,
-                     author TEXT,
-                     year INTEGER
-                      );
+                     > title TEXT,
+                     > author TEXT,
+                    >  year INTEGER
+                      > );
 
 
 
