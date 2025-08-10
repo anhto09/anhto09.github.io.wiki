@@ -14,7 +14,7 @@ Don’t worry if this is new — we’ll go step-by-step.
 
 ---
 
-## 📅 Weekly Plan
+## Weekly Plan
 
 **Each task should take about 1 hour.**  
 Focus on making steady progress, not perfection.
