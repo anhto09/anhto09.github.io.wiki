@@ -65,8 +65,9 @@ Copy
 Edit
 az group list
 az account show
-az group create --name myResourceGroup --location eastus --no-wait --debug
+az group create --name myResourceGroup --location eastus --no-wait --debug```
+
 (Debug shows API calls but does not create resources unless confirmed.)
 
-GCP:
+
 
