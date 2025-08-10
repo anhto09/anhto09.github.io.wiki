@@ -1,228 +1,110 @@
-# # 
-**Week 1-2: Document Local Development Setup**
-This guide will help you set up a development environment on a new computer. It includes the tools I used and how to install them. 
-**1. VS Code (Visual Studio Code)**
-* What is it?
-> VS Code is a free code editor made by Microsoft. You use it to write and edit code.
-* Why do I use it?
-> It supports many programming languages (like Python, JavaScript)
-> It has extensions (like Git, Docker, Python support)
-> It's lightweight and easy to use
-* How to install it:
-    1. Go to: https://code.visualstudio.com/
-    2. Click Download for your OS (Windows, Mac, Linux)
-    3. Open the download file and follow the steps to install
-    4. Open VS Code after installation
-    5. Install useful extensions:
-        * Python
-        * Docker
-**2. What is Git?**
-> Git is a version control system. It helps you track changes in your code and work with GitHub
-* Why do I use it?
- > To save code history
- > To work with GitHub (push/pull code)
- > To collaborate with others
-* How to install it:
-    1. Go to: https://git-scm.com/
-    2. Click Download for your OS
-    3. Open the installer and click Next (default options are OK)
-    4. After installing, open a terminal or command prompt
-    5. Type: git --version to check if it works
-    6. Set your name and email (only the first time):
-        git config --global user.name "Your Name"
-        git config --global user.email "your@email.com"
+# Week 1 – Building My Personal Brand & Setting Up Technical Profiles
 
-**3. What is Python?**
-> Python is a programing language. You use it to build scripts, apps, and automation.
-* Why do I use it?
-> Easy to learn
-> Use for APIS, data, DevOps tools
-* How to install it:
-> Go to: https://www.python.org/downloads/
-> Download the latest version
-> During installation, check the box that says "Add Python to PATH"
-> Open a terminal and type:
-   python --version 
-  You should see something like: Python 3.12.1
-**4. What is Node.js ?**
-> Node.js lets you run JavaScript outside the browser, like on a server or for tools. 
-* Why do I use it?
-> To run JavaScript tools
-> To install packages using npm (Node Package Manager)
-* How to install it:
-1. Go to: https://nodejs.org/
-2. Download the LTS version (Long Term Support)
-3. Open the installer and follow the instructions
-4. After installation, check it with:
-* node --version
-* npm --version
-Week 3: Programming Basics
+## Overview
+The first week at **DBZen** focused on building my personal brand, setting up important technical profiles, and laying the foundation for future work in tech. This included creating accounts across multiple platforms, exploring cloud services, and engaging with the tech community online.
 
-Week 4-5: Cloud & Database
-Part A: Cloud Computing
-1. What is Cloud Computing?
- > Cloud computing means using someone else's computers (servers) over the internet to store data or run applications - instead of using your own computer.
-*  3 Cloud Service Models:
-1. IaaS: Infrastructure as a Service. You rent servers, storage and networking. Example: Microsoft Azure Virtual Machine
-2. Paas: Platform as a Service. You rent everything you need to build/run apps (no need to manage servers). Examples: Google App Engine
-3. SaaS: Software as a Service. You use software through the web. Examples: Gmail, Goole Docs, Zoom.
+The goal was to create a **strong, professional presence** while also preparing the accounts and tools that I will use throughout this internship and beyond.
 
-CLI (Command Line Interface)
-Commands I Used:
-These commands were used to interact with cloud platforms like Azure or AWS.
- * Azure CLI
- * AWS CLI
+---
 
-Part B: Databases & SQL
-* What is a Database?
- > A database is a system that stores and organizes data.
- > SQL (Structure Query Language) is the language used to communicate with relational database
- * SQL commands I Learned:
-1. CREATE TABLE: Make a new table
-2. INSERT INTO: Add data to a table
-3. SELECT: View data from a table
-4. WHERE: Filter specific rows
-5. UPDATE: Change existing data
-6. DELETE: Remove data from a table 
+## Important Note
+All accounts were created using **my personal email** (not my DBZen work email).  
+These profiles are part of my personal technical brand and will be used throughout my career.
 
-* Example from My "Book Library" Project:
+---
 
-a. Create a table:
+## Daily Tasks
 
-> CREATE TABLE books ( id INTEGER PRIMARY KEY, 
-                    title TEXT,
-                    author TEXT,
-                    year INTEGER
-                     );
+### 1. Create a HackerRank Profile
+**Website:** [https://www.hackerrank.com](https://www.hackerrank.com)  
+- Signed up with my personal email.  
+- Completed my basic profile information.  
+- Saved my profile link for later use.  
 
-b. Insert books:
+---
 
-> INSERT INTO books( title, author, year)
+### 2. Complete 7 Skill Assessments on HackerRank
+- Chose **7 different skills** (1 per day/session).  
+- Used available practice materials to prepare.  
+- Treated results as a baseline — passing was not required at this stage.  
 
-> VALUES ('The Alchemist', 'Paulo Coelho', 1988)
+---
 
-c. View all books:
+### 3. Create a Personal GitHub Account
+**Website:** [https://github.com](https://github.com)  
+- Selected a **professional username**.  
+- Filled out my profile with a **bio** and **location**.  
+- Will use this account to host code and projects later in the program.  
 
-> SELECT* FROM books;
+---
 
-d. Find books by author:
+### 4. Create a Personal YouTube Channel
+**Website:** [https://youtube.com](https://youtube.com)  
+- Created a channel using my **real name/brand name**.  
+- Added a **profile picture**, **description**, and **contact info**.  
+- No videos uploaded yet — will be used later for AI-generated content.  
 
-> SELECT * FROM books
-WHERE author = 'Paulo Coelho';
+---
 
-* Summary:
-* * Cloud Computing lets us rent powerful computers and storage through the internet.
-* * We used CLI tools to interact with Azure and AWS.
-* * Databases store and organize data.
-* * SQL helps us add, view, and manage that data.
-* * The "Book Library" project helped practice using SQL with real examples
+### 5. Create a Free Snowflake Account
+**Website:** [https://signup.snowflake.com](https://signup.snowflake.com)  
+- Signed up for a **free trial**.  
+- Chose **AWS** or **Azure** as the hosting option.  
+- Stored login credentials securely.  
 
+---
 
-Week 6: APIs (Application Programing Interfaces)
-* What is an API?
-> An API lets one program talk to another. It acts like a messenger - you send a request, and it sends data back.
-  Think of it like:
-"Hey SpaceX, give me the latest rocket launch info!"
-And the API replies with the data. 
-* Tools I Used:
-* * Postman - A tool to test APIs without writing code.
-* * Python + Requests - Used in a script to get data from APIs and save it.
-* * JSON - The format data usually comes in from an API
-* **Example: SpaceX API Project:**
-1. **Task**: Get information about the latest 5 SpaceX launches.
-**Python Script Example:**
+### 6. Create a Free AWS Account
+**Website:** [https://aws.amazon.com/free](https://aws.amazon.com/free)  
+- Used personal email and selected the **Free Tier**.  
+- Added a valid payment method (AWS only charges if usage exceeds the free tier).  
+- Saved my **access credentials**.  
 
-> import requests
+---
 
-> import json
+### 7. Create a Free Azure Account
+**Website:** [https://azure.microsoft.com/free](https://azure.microsoft.com/free)  
+- Activated my **free credit** (up to $200).  
+- Verified my identity with a credit card.  
 
-> url = "https://api.spacexdata/com/v4/launches/latest"
+---
 
-> response = requests.get(url)
+### 8. Create a Free Google Cloud Platform (GCP) Account
+**Website:** [https://cloud.google.com/free](https://cloud.google.com/free)  
+- Signed in with my **Google account**.  
+- Activated the **free tier** and $300 credit (if eligible).  
 
-> data = response.json()
+---
 
-> print("Mission Name:", data['name'])
+### 9. Create a Professional LinkedIn Account
+**Website:** [https://www.linkedin.com](https://www.linkedin.com)  
+- Uploaded a **professional headshot** with a plain background.  
+- Updated my **headline** and **summary** to reflect my interest in tech, data, or AI.  
+- Used AI tools like **ChatGPT** or **Grammarly** to reframe past experiences into tech-relevant skills.  
 
-> print("Launch Data:", data['date_utc'])
+---
 
+### 10. Engage on LinkedIn
+- Read **3 technical LinkedIn articles** related to:
+  - Data  
+  - AI  
+  - Software Development  
+  - Project Management  
+  - Healthcare or FinTech  
+- Wrote thoughtful, **one-paragraph comments** on each.  
+- Created **1 original LinkedIn post**:
+  - Selected a tech topic I’m curious about.  
+  - Used AI for **outline assistance only**.  
+  - Wrote the full post in my own words.  
 
+---
 
+## Key Learnings
+- A strong online presence is essential for **networking and professional growth**.  
+- Creating cloud accounts early allows me to **explore services** before project work begins.  
+- Engagement on platforms like **LinkedIn** helps build visibility in the tech community.  
 
-* **Week 7: DevOps - Docker and CI/CD**
-> **What is Docker?**
-Docker is a tool that packages your app and all its files into one container. This means it runs the same anywhere - your laptop, another computer, or the cloud.  Think of it like a box with your app and everything it needs inside. 
+---
 
-**My Dockerfile **
-
-#Use Python base image
-
-FROM python:3:10
-
-#Set working directory
-
-WORKDIR/ app
-
-#Copy script into container
-
-COPY script.py
-
-#Install required libraries (if any)
-
-RUN pip install requests
-
-#Run the script
-
-CMB ["python", "script.py"]
-
-**How I used it:**
-
-* Created a Dockerfile
-* Built an image:
-> docker build -t my-script.
-
-* Ran the container:
-> docker run my-script
-
-
-**What is CI/CD?**
-**CI/CD = Continuous integration/continuous Delivery**
-
-It's about automating the testing and deployment of code:
-* **CI**: Automatically checks your code when you push to GitHub
-* **CD**: Automatically deploys it to a server or cloud
-
-**My GitHub Actions Workflow**
-
-Here's an example Github Actions file (.github/workflows/main.yml):
-
-name: Run Script
-
-on: [push]
-
-jobs:
-  build:
-    run-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v2
-      
-      - name: Set up Python
-        uses: actions/setup-python@v2
-        with:
-          python-version: '3.10'
-
-       - name: Install dependencies
-          run: pip install requests
- 
-         name: Run script
-          run: python script.py
-
-**What I learned:**
-* How to create .yml files for workflows
-* How GitHub Actions can automatically run my script when I pus code. 
-
-
-
-
-
+## Reflection
+This week was about **setting the stage** for the rest of the internship. By creating accounts, setting up profiles, and engaging with the community, I now have the professional tools and platforms I’ll need to **showcase my work**, **collaborate**, and continue growing as a **tech professional**.  
