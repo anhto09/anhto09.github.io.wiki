@@ -1,71 +1,113 @@
-# Week 8 – Documentation & Wiki
+# Week 7 – Intro to DevOps
 
-**Theme:** Organizing What You Know  
-**Goal:** Bring together everything from Weeks 1–7 into your own technical wiki.
+**Theme:** Automation & Pipelines  
+**Goal:** Learn to package an app into a container and set up automated workflows. Understand why these tools save time and prevent errors.
 
 ---
 
 ## Why This Week Matters
 
-- Your wiki is your learning story — skills, projects, and growth.  
-- Clear notes help new people learn quickly and avoid confusion.  
-- A well-organized wiki is one place for all your important info.  
-- Writing things down helps you remember and lets others work without you.  
-- Good docs help your future self understand what you did and why.
+- **Deployable data:** Package and deploy your apps quickly and easily.  
+- **Smooth to production:** DevOps makes moving from coding to deployment faster and more consistent.  
+- **Automate the boring stuff:** Let tools handle repetitive work so you can focus on solving problems.  
+- **Containers = consistency:** Run your app the same way everywhere, avoiding “works on my machine” issues.  
+- **Pipelines for speed:** Automated testing and deployment make shipping code reliable and fast.
 
 ---
 
-## Phase 1 – Pick and Set Up Your Wiki (Days 1–2)
+## Phase 1 – Preparation & Resourcefulness Challenge (Days 1–2)
 
-### What to Do:
+- **Improve your Week 6 script:**  
+  Add error handling for:  
+  - API request failures  
+  - JSON parsing errors  
+  - File permission or disk space issues  
+  - Clear logs and error codes  
+  **Goal:** A stronger script that fails gracefully.
 
-- **Choose a tool:**  
-  - Notion – easy and flexible  
-  - MkDocs – turns Markdown into a simple site, works well on GitHub Pages  
-  - GitHub Wiki – built into your repo  
+- **Manual typing challenge (2 videos):**  
+  - *Video 1:* Type your improved script by hand into a plain text editor (10–15 min).  
+  - *Video 2:* Without your original file, retype it by watching Video 1 (20–30 min), fixing errors as you go.  
+  **Goal:** Build patience, problem-solving, and see why automation matters.
 
-- Set it up so it’s ready to use.
-
-- Plan your pages: Group by week or topic. Example:  
-  - *Foundational Skills* (Git, CLI)  
-  - *DevOps* (Docker, pipelines)
-
----
-
-## Phase 2 – Add Your Content (Days 3–5)
-
-### What to Include:
-
-- **Local Dev Setup:**  
-  Steps to set up a new PC like in Week 2. Explain what each tool does.
-
-- **Cloud & Databases:**  
-  Simple notes on IaaS, PaaS, SaaS, plus CLI commands.  
-  Add basic SQL commands and examples from your “Book Library” project.
-
-- **APIs & DevOps:**  
-  How you worked with APIs in Week 6.  
-  Add Docker and CI/CD info from Week 7, with commands and your workflow.
+- **Set up a cloud environment with Docker (no local install):**  
+  - Best: GitHub Codespaces (ready Linux + Docker)  
+  - Alternative: Play with Docker (quick terminal practice)  
+  **Goal:** Have a working Docker setup in the cloud.
 
 ---
 
-## Phase 3 – Share and Reflect (Days 6–7)
+## Phase 2 – Learn Docker Basics (Days 3–4)
 
-- **Share your wiki:**  
-  Link it in your GitHub `README.md` and post it on LinkedIn.
+- **Docker commands to practice:**  
+  `docker version`, `docker info`, `docker pull`, `docker run`, `docker ps`, `docker stop`, `docker rm`, `docker images`, `docker rmi`
 
-- **Write a short blog:**  
-  Why documentation matters, why you picked your tool, what you learned.
+- **Run containers:**  
+  - nginx web server (check with `curl localhost`)  
+  - Postgres database (learn environment variables + ports)  
+  - Stop and remove containers when done
 
-- **Make a 4–7 min video:**  
-  Show your wiki, walk through it, explain choices, share key takeaways.
+- **Containerize your Week 6 app:**  
+  - Make a `week7_devops` folder in your repo  
+  - Copy your improved script into it  
+  - Write a Dockerfile:  
+    - Use a base image (e.g., `python:3.9-slim`)  
+    - Copy your script in  
+    - Install needed packages  
+    - Set the run command  
+  - Build: `docker build -t my-api-app .`  
+  - Run and test your container
 
 ---
 
-## Tips for the Week
+## Phase 3 – Automate with GitHub Actions (Day 5)
 
-- Write for someone new — keep it clear and simple.  
-- Use the same style and format throughout.  
-- Keep updating your wiki over time.  
-- Link related topics together (e.g., SQL with APIs, Docker with CI/CD).  
-- Ask for help if something is hard to organize.
+- Learn CI/CD basics – How automated pipelines test and deploy code.
+
+- Create a workflow file `.github/workflows/main.yml` with:  
+  - Trigger on pushes to `main` branch  
+  - Checkout code  
+  - Build your Docker image  
+  - Run a simple test inside the container  
+  - (Optional) Deploy with a free service like Google Cloud Run
+
+**Goal:** Automatic build/test for your containerized app.
+
+---
+
+## Phase 4 – Document & Share (Days 6–7)
+
+- **Update your repo with:**  
+  - Dockerfile  
+  - Improved Week 6 script  
+  - GitHub Actions workflow file  
+  - README explaining:  
+    - Week 7 goals and tasks  
+    - How to build/run the Docker image  
+    - How the workflow works  
+    - Your thoughts on the manual typing challenge
+
+- **Write a blog post covering:**  
+  - What DevOps, containers, and CI/CD are  
+  - How you learned Docker and built your container  
+  - Why automation helps  
+  - What you learned from the challenge  
+  - Problems you solved
+
+- **Record a short video (5–10 min) including:**  
+  - Intro to DevOps/Docker/CI-CD  
+  - Clips from your two typing videos  
+  - Demo Docker commands in Codespaces  
+  - Show your image build and run  
+  - Show your GitHub Actions workflow running  
+  - Share your main takeaways
+
+---
+
+## Tips
+
+- Be patient – Manual typing is tough but worth it.  
+- Read error messages – They’re your best debugging clues.  
+- Get help for concepts – Look things up, but don’t copy code directly.  
+- Commit often – Keep your GitHub repo updated.  
+- Ask for help – DevOps can be tricky at first.
