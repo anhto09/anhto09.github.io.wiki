@@ -1,6 +1,4 @@
-## Welcome Interns!
-
-Welcome to Week 4 at DBZen! This week, we shift focus to foundational cloud computing concepts. The goal is to understand what cloud computing is and explore both user interfaces (UI) and command-line tools (CLI) without incurring any costs. Don’t worry if these platforms seem complex at first — this guide will walk you through each task step-by-step.
+This week, we shift focus to foundational cloud computing concepts. The goal is to understand what cloud computing is and explore both user interfaces (UI) and command-line tools (CLI) without incurring any costs. Don’t worry if these platforms seem complex at first — this guide will walk you through each task step-by-step.
 
 ---
 
