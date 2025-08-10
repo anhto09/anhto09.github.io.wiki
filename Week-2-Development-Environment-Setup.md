@@ -1,47 +1,72 @@
-
-# Week 2: Local Development Environment Setup & Version Control
+# Week 2 – Local Development Setup & Version Control
 
 **Theme:** Developer Basics  
-**Goal:** Learn to build and manage code locally and track versions
+**Goal:** Learn how to set up your coding tools, build and manage code locally, and use version control to track changes.
 
 ---
 
-## Week Two Tasks: Daily Breakdown
+## Welcome to Week 2 at DBZen!
 
-Each task should take approximately **1 hour**. Pace yourself — your goal is progress, not perfection.
+This week, we will set up the tools that most modern developers use every day.  
+By the end of the week, you will have a working coding environment and know the basics of Git, the tool for tracking changes in your code.
 
-### 1. Install VS Code
-- Download and install **Visual Studio Code**, a popular code editor.  
-- Familiarize yourself with its basic interface.
+Don’t worry if this is new — we’ll go step-by-step.
 
-### 2. Install Git + Git Bash
-- Download and install **Git** (the version control system).  
-- Ensure **Git Bash** (a command-line interface) is also installed, as it's common for Git commands.  
-- Perform a basic version check in Git Bash:  
+---
+
+## 📅 Weekly Plan
+
+**Each task should take about 1 hour.**  
+Focus on making steady progress, not perfection.
+
+---
+
+### **Day 1 – Install VS Code**
+- Download and install [Visual Studio Code](https://code.visualstudio.com/), a popular code editor.
+- Open it and explore the interface.
+
+---
+
+### **Day 2 – Install Git + Git Bash**
+- Download and install [Git](https://git-scm.com/).
+- Make sure **Git Bash** is installed (a command-line tool for Git commands).
+- Open Git Bash and type:
   ```bash
   git --version
 
-### 3. Install Python (or Node.js based on interest)
+### Day 3 - Install Python or Node.js
 
-Choose and install either:  
-- **Python** ([python.org](https://www.python.org))  
-- **Node.js** ([nodejs.org](https://nodejs.org))  
+1. **Choose Your Language**
+   - Decide whether you want to install **Python** or **Node.js** based on your project requirements.
 
-Verify installation by running in your terminal or Git Bash:  
-```bash
-python --version
-or
+2. **Install Python**
+   - Go to the [Python downloads page](https://www.python.org/downloads/).
+   - Download the latest version for your operating system.
+   - During installation, make sure to check **"Add Python to PATH"**.
+   - Verify the installation:
+     ```bash
+     python --version
+     ```
 
-bash
-Copy
-Edit
-node --version ```
+3. **OR Install Node.js**
+   - Go to the [Node.js downloads page](https://nodejs.org/en/download/).
+   - Download the LTS (Long Term Support) version for your operating system.
+   - Verify the installation:
+     ```bash
+     node --version
+     npm --version
+     ```
 
-### 4. Clone a Public GitHub Repo
+4. **Confirm Installation**
+   - Open a terminal or command prompt and run the above commands to ensure your chosen language is properly installed.
+## Day 4 - Clone a Public GitHub Repository
 
-- Visit [GitHub.com](https://github.com) and find any public repository that interests you (e.g., a simple "hello world" project or open-source library).
+1. **Find a Repository**
+   - Visit [GitHub.com](https://github.com) and search for a public repository that interests you (e.g., a "Hello World" project or an open-source library).
 
-- Use Git Bash to clone the repository:
+2. **Copy the Repository URL**
+   - On the repo page, click **Code** → copy the HTTPS or SSH URL.
 
-```bash
-git clone [repo-url]
+3. **Clone the Repository Using Git Bash**
+   ```bash
+   git clone [repo-url]
