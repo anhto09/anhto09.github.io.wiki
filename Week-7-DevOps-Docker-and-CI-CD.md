@@ -1,174 +1,113 @@
-# Week 7: Intro to DevOps
+# Week 7 – Intro to DevOps
+
+**Theme:** Automation & Pipelines  
+**Goal:** Learn to package an app into a container and set up automated workflows. Understand why these tools save time and prevent errors.
 
 ---
 
-## Welcome Interns!
+## Why This Week Matters
 
-Welcome to Week 7 at DBZEN! This week will be intense and incredibly valuable as we build on your API skills by diving into DevOps concepts — focusing on automation, containerization, and continuous delivery. You will develop automation muscle and gain a practical understanding of modern software deployment.
-
----
-
-## Theme  
-**Automation & Pipelines**
-
-## Goal  
-Build automation skills by containerizing an application and creating automated workflows, while tackling unique challenges to highlight the value of these practices.
+- **Deployable data:** Package and deploy your apps quickly and easily.  
+- **Smooth to production:** DevOps makes moving from coding to deployment faster and more consistent.  
+- **Automate the boring stuff:** Let tools handle repetitive work so you can focus on solving problems.  
+- **Containers = consistency:** Run your app the same way everywhere, avoiding “works on my machine” issues.  
+- **Pipelines for speed:** Automated testing and deployment make shipping code reliable and fast.
 
 ---
 
-## DBZEN Intro: The Engine of Efficiency
+## Phase 1 – Preparation & Resourcefulness Challenge (Days 1–2)
 
-- **Deployable Data:** Package and deploy your data-handling applications efficiently.  
-- **Build Bridges to Production:** DevOps creates seamless transitions from development to deployment for speed and consistency.  
-- **Zenith of Automation:** Master tools that automate repetitive tasks, freeing you to innovate.  
-- **Empowerment Through Containers:** Containers ensure consistent environments, solving "works on my machine" problems.  
-- **Navigating CI/CD:** Understand how automated pipelines test and deploy code reliably and faster.
+- **Improve your Week 6 script:**  
+  Add error handling for:  
+  - API request failures  
+  - JSON parsing errors  
+  - File permission or disk space issues  
+  - Clear logs and error codes  
+  **Goal:** A stronger script that fails gracefully.
 
----
+- **Manual typing challenge (2 videos):**  
+  - *Video 1:* Type your improved script by hand into a plain text editor (10–15 min).  
+  - *Video 2:* Without your original file, retype it by watching Video 1 (20–30 min), fixing errors as you go.  
+  **Goal:** Build patience, problem-solving, and see why automation matters.
 
-## Weekly Task Plan
-
-### Phase 1: Pre-flight Checks & The Resourcefulness Challenge (Days 1-2)
-
-#### 1. Exceptional Handling Audit & Implementation (Week 6 Script Review)  
-- Review your Week 6 API + CSV script.  
-- Identify failure points and add robust error handling:  
-  - API request failures (timeouts, HTTP errors).  
-  - JSON parsing errors.  
-  - File operation issues (permissions, disk space).  
-  - Graceful exits with error codes and clear logging.  
-- **Goal:** Resilient script with clear error feedback.
-
-#### 2. The Monotony & Resourcefulness Challenge (Two-Video Task)  
-- **Video 1:** Record yourself hand-typing your error-handled Week 6 script into a plain text editor (10-15 mins). Upload privately.  
-- **Video 2:** Without referencing your original file or copy/pasting, re-type the script by watching Video 1 (20-30+ mins). Use error messages and general knowledge to debug. Upload.  
-- **Goal:** Develop patience, resourcefulness, and understand why automation matters.
-
-#### 3. Cloud Environment Setup (No Local Docker Installation)  
-- **Option 1 (Recommended):** Use [GitHub Codespaces](https://github.com/features/codespaces) — launch a Codespace for a ready Linux environment with Docker.  
-- **Option 2:** Use [Play with Docker (PWD)](https://labs.play-with-docker.com/) for quick terminal practice if Codespaces is not accessible.  
-- **Goal:** Set up a cloud environment with Docker.
+- **Set up a cloud environment with Docker (no local install):**  
+  - Best: GitHub Codespaces (ready Linux + Docker)  
+  - Alternative: Play with Docker (quick terminal practice)  
+  **Goal:** Have a working Docker setup in the cloud.
 
 ---
 
-### Phase 2: Docker Fundamentals (Days 3-4)
+## Phase 2 – Learn Docker Basics (Days 3–4)
 
-#### 4. Docker Basics & Commands  
-- Run commands like `docker version`, `docker info`.  
-- Practice `docker pull`, `docker run`, `docker ps`, `docker stop`, `docker rm`, `docker images`, `docker rmi`.  
-- **Goal:** Gain familiarity with Docker CLI basics.
+- **Docker commands to practice:**  
+  `docker version`, `docker info`, `docker pull`, `docker run`, `docker ps`, `docker stop`, `docker rm`, `docker images`, `docker rmi`
 
-#### 5. Pull and Run Containers  
-- Pull and run an `nginx` web server container; verify with `curl localhost`.  
-- Pull and run a `postgres` database container; learn environment variables and port mapping.  
-- Practice stopping and removing containers.  
-- **Goal:** Manage standard Docker images.
+- **Run containers:**  
+  - nginx web server (check with `curl localhost`)  
+  - Postgres database (learn environment variables + ports)  
+  - Stop and remove containers when done
 
-#### 6. Containerize Your Week 6 App  
-- Create a `week7_devops` folder in your repo/Codespace.  
-- Copy your error-handled Week 6 script there.  
-- Create a `Dockerfile` that:  
-  - Uses a base image (e.g., `python:3.9-slim`, `node:16-alpine`).  
-  - Copies your script into the container.  
-  - Installs dependencies (e.g., `requests`).  
-  - Specifies the command to run your script.  
-- Build your image:  
-  ```bash
-  docker build -t my-api-app .
-Run the container and verify it executes correctly (consider mounting volumes to view output files).
+- **Containerize your Week 6 app:**  
+  - Make a `week7_devops` folder in your repo  
+  - Copy your improved script into it  
+  - Write a Dockerfile:  
+    - Use a base image (e.g., `python:3.9-slim`)  
+    - Copy your script in  
+    - Install needed packages  
+    - Set the run command  
+  - Build: `docker build -t my-api-app .`  
+  - Run and test your container
 
-Goal: Functional Dockerfile and runnable image.
+---
 
-Phase 3: Automation with GitHub Actions (Day 5)
-7. Introduction to CI/CD & GitHub Actions
-Read about Continuous Integration (CI) and Continuous Deployment (CD).
+## Phase 3 – Automate with GitHub Actions (Day 5)
 
-Learn basics of GitHub Actions.
+- Learn CI/CD basics – How automated pipelines test and deploy code.
 
-Goal: Conceptual understanding of automated pipelines.
+- Create a workflow file `.github/workflows/main.yml` with:  
+  - Trigger on pushes to `main` branch  
+  - Checkout code  
+  - Build your Docker image  
+  - Run a simple test inside the container  
+  - (Optional) Deploy with a free service like Google Cloud Run
 
-8. Create a GitHub Actions Workflow
-Create .github/workflows/main.yml in your repo.
+**Goal:** Automatic build/test for your containerized app.
 
-Define workflow triggered on pushes to main.
+---
 
-Steps should:
+## Phase 4 – Document & Share (Days 6–7)
 
-Checkout code.
+- **Update your repo with:**  
+  - Dockerfile  
+  - Improved Week 6 script  
+  - GitHub Actions workflow file  
+  - README explaining:  
+    - Week 7 goals and tasks  
+    - How to build/run the Docker image  
+    - How the workflow works  
+    - Your thoughts on the manual typing challenge
 
-Build your Docker image (use docker/build-push-action or similar).
+- **Write a blog post covering:**  
+  - What DevOps, containers, and CI/CD are  
+  - How you learned Docker and built your container  
+  - Why automation helps  
+  - What you learned from the challenge  
+  - Problems you solved
 
-Run a simple test inside the container (e.g., execute script, verify CSV creation).
+- **Record a short video (5–10 min) including:**  
+  - Intro to DevOps/Docker/CI-CD  
+  - Clips from your two typing videos  
+  - Demo Docker commands in Codespaces  
+  - Show your image build and run  
+  - Show your GitHub Actions workflow running  
+  - Share your main takeaways
 
-(Optional) Deploy using free services like Google Cloud Run if comfortable.
+---
 
-Commit and push workflow to trigger the action.
+## Tips
 
-Goal: Automated build/test workflow for your containerized app.
-
-Phase 4: Documentation & Sharing (Days 6-7)
-9. Update GitHub Repository
-In week7_devops folder, include:
-
-Dockerfile
-
-Error-handled Week 6 script
-
-GitHub Actions workflow YAML file
-
-Updated README.md explaining:
-
-Week 7 goals and tasks
-
-How to build/run Docker image
-
-How GitHub Actions workflow works
-
-Reflection on the manual typing challenge and automation value
-
-Goal: Well-documented repo showing DevOps progress.
-
-10. Blog Post Recap
-Write a blog post covering:
-
-Intro to DevOps, containers, and CI/CD.
-
-Your Docker learning and app containerization journey.
-
-GitHub Actions and automation benefits.
-
-Reflection on the Monotony & Resourcefulness Challenge.
-
-Challenges and solutions.
-
-Goal: Clear, reflective blog post demonstrating your understanding.
-
-11. Video Recap
-Create a 5-10 minute video including:
-
-Intro to DevOps, Docker, and CI/CD.
-
-Snippets of your two manual typing videos.
-
-Demo Docker commands in Codespace terminal.
-
-Build and run your Docker image.
-
-Show GitHub Actions workflow running.
-
-Explain flow: code → container → automated pipeline.
-
-Share key takeaways on error handling and automation lessons.
-
-Goal: Engaging video showcasing your hands-on DevOps work.
-
-Important Notes for the Week
-Patience is Key: Manual typing is hard but a valuable learning tool.
-
-Embrace Error Messages: They guide you in debugging without direct code access.
-
-Use Conceptual Help: For manual typing, use AI or search engines to understand syntax/errors — avoid direct code copying.
-
-GitHub is Your Hub: Commit frequently, keep your repo updated.
-
-Ask Questions: Reach out whenever stuck; DevOps and CI/CD can be complex.
+- Be patient – Manual typing is tough but worth it.  
+- Read error messages – They’re your best debugging clues.  
+- Get help for concepts – Look things up, but don’t copy code directly.  
+- Commit often – Keep your GitHub repo updated.  
+- Ask for help – DevOps can be tricky at first.
