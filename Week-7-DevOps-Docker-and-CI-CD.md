@@ -1,113 +1,132 @@
-# Week 7 – Intro to DevOps
+# Week 6 – APIs and Integration
 
-**Theme:** Automation & Pipelines  
-**Goal:** Learn to package an app into a container and set up automated workflows. Understand why these tools save time and prevent errors.
-
----
-
-## Why This Week Matters
-
-- **Deployable data:** Package and deploy your apps quickly and easily.  
-- **Smooth to production:** DevOps makes moving from coding to deployment faster and more consistent.  
-- **Automate the boring stuff:** Let tools handle repetitive work so you can focus on solving problems.  
-- **Containers = consistency:** Run your app the same way everywhere, avoiding “works on my machine” issues.  
-- **Pipelines for speed:** Automated testing and deployment make shipping code reliable and fast.
+Welcome, Interns! This week, we’ll learn how different applications talk to each other using APIs (Application Programming Interfaces). Think of APIs as invisible bridges that let software share information and work together. If you understand APIs, you’ll understand a big part of how modern software systems connect and exchange data.
 
 ---
 
-## Phase 1 – Preparation & Resourcefulness Challenge (Days 1–2)
+## Theme  
+**Data Exchange + System Interaction**
 
-- **Improve your Week 6 script:**  
-  Add error handling for:  
-  - API request failures  
-  - JSON parsing errors  
-  - File permission or disk space issues  
-  - Clear logs and error codes  
-  **Goal:** A stronger script that fails gracefully.
-
-- **Manual typing challenge (2 videos):**  
-  - *Video 1:* Type your improved script by hand into a plain text editor (10–15 min).  
-  - *Video 2:* Without your original file, retype it by watching Video 1 (20–30 min), fixing errors as you go.  
-  **Goal:** Build patience, problem-solving, and see why automation matters.
-
-- **Set up a cloud environment with Docker (no local install):**  
-  - Best: GitHub Codespaces (ready Linux + Docker)  
-  - Alternative: Play with Docker (quick terminal practice)  
-  **Goal:** Have a working Docker setup in the cloud.
+## Goal  
+Learn how to use public APIs to get data, work with it, and share it.
 
 ---
 
-## Phase 2 – Learn Docker Basics (Days 3–4)
-
-- **Docker commands to practice:**  
-  `docker version`, `docker info`, `docker pull`, `docker run`, `docker ps`, `docker stop`, `docker rm`, `docker images`, `docker rmi`
-
-- **Run containers:**  
-  - nginx web server (check with `curl localhost`)  
-  - Postgres database (learn environment variables + ports)  
-  - Stop and remove containers when done
-
-- **Containerize your Week 6 app:**  
-  - Make a `week7_devops` folder in your repo  
-  - Copy your improved script into it  
-  - Write a Dockerfile:  
-    - Use a base image (e.g., `python:3.9-slim`)  
-    - Copy your script in  
-    - Install needed packages  
-    - Set the run command  
-  - Build: `docker build -t my-api-app .`  
-  - Run and test your container
+## Key Ideas  
+- Data is always moving — between systems, services, and apps.  
+- APIs set the rules for how these systems talk to each other.  
+- You’ll learn how to send a request to an API, get a response back, and work with that data.  
+- We’ll use JSON (a standard data format you learned about in Week 5).  
+- You’ll practice with real public APIs and bring data from different sources together.
 
 ---
 
-## Phase 3 – Automate with GitHub Actions (Day 5)
+## Weekly Plan
 
-- Learn CI/CD basics – How automated pipelines test and deploy code.
+### Phase 1 – Learn the Basics (Days 1–2)  
 
-- Create a workflow file `.github/workflows/main.yml` with:  
-  - Trigger on pushes to `main` branch  
-  - Checkout code  
-  - Build your Docker image  
-  - Run a simple test inside the container  
-  - (Optional) Deploy with a free service like Google Cloud Run
+**What is an API?**  
+- Understand what APIs do and why they’re important.  
+- Learn the basics of HTTP methods:  
+  - GET (get data)  
+  - POST (send data)  
+  - PUT (update)  
+  - DELETE (remove)  
+- Learn how requests and responses work, and how JSON fits into this.
 
-**Goal:** Automatic build/test for your containerized app.
+**Action:**  
+- Watch or read “What is an API?” resources.  
+- Review Week 5 JSON notes.
 
----
-
-## Phase 4 – Document & Share (Days 6–7)
-
-- **Update your repo with:**  
-  - Dockerfile  
-  - Improved Week 6 script  
-  - GitHub Actions workflow file  
-  - README explaining:  
-    - Week 7 goals and tasks  
-    - How to build/run the Docker image  
-    - How the workflow works  
-    - Your thoughts on the manual typing challenge
-
-- **Write a blog post covering:**  
-  - What DevOps, containers, and CI/CD are  
-  - How you learned Docker and built your container  
-  - Why automation helps  
-  - What you learned from the challenge  
-  - Problems you solved
-
-- **Record a short video (5–10 min) including:**  
-  - Intro to DevOps/Docker/CI-CD  
-  - Clips from your two typing videos  
-  - Demo Docker commands in Codespaces  
-  - Show your image build and run  
-  - Show your GitHub Actions workflow running  
-  - Share your main takeaways
+**Goal:** Have a clear understanding of how APIs and HTTP work.
 
 ---
 
-## Tips
+**Using Postman**  
+- Install Postman (a tool to test APIs).  
+- Try out 1–2 public APIs such as:  
+  - Weather API (needs API key)  
+  - SpaceX API (no key needed)  
+  - PokéAPI (no key needed)  
+- Practice sending GET requests and looking at the JSON data that comes back.  
+- Learn what HTTP status codes mean (e.g., 200 = OK).
 
-- Be patient – Manual typing is tough but worth it.  
-- Read error messages – They’re your best debugging clues.  
-- Get help for concepts – Look things up, but don’t copy code directly.  
-- Commit often – Keep your GitHub repo updated.  
-- Ask for help – DevOps can be tricky at first.
+**Goal:** Be comfortable using Postman to explore and understand API responses.
+
+---
+
+### Phase 2 – Coding with APIs (Days 3–4)  
+
+**Fetch API Data with Code**  
+- Pick Python (with `requests` library) or JavaScript (with `fetch`).  
+- Choose an API you tested in Postman.  
+- Write code that:  
+  - Sends a GET request.  
+  - Handles the response.  
+  - Reads JSON and turns it into data your program can use.  
+  - Logs important info (e.g., rocket name, launch date).
+
+**Goal:** Fetch and read JSON data in your code.
+
+---
+
+**Save API Data to CSV**  
+- Update your code to pull out specific data (e.g., mission name, launch date, rocket name).  
+- Save that data into a CSV file.  
+  - Python: use the `csv` module.  
+  - JavaScript: write CSV manually or use a library (if allowed).  
+- Add notes on how this could be stored in a database later.
+
+**Goal:** Create a CSV file from API data.
+
+---
+
+### Phase 3 – Share Your Work (Day 5)  
+
+**Update GitHub**  
+- Make a new folder in your repo (e.g., `week6_api_integration`).  
+- Add:  
+  - Your code files.  
+  - Screenshots from Postman.  
+  - Example CSV files.  
+  - A README with:  
+    - What the project is about.  
+    - Which APIs you used.  
+    - How to run your code.  
+    - How JSON and CSV work in this project.  
+- Commit regularly with clear messages.
+
+**Goal:** Have a complete, documented GitHub project.
+
+---
+
+**Blog Post Recap**  
+Write a post that explains:  
+- What APIs are and why they matter.  
+- Your steps from Postman to code to CSV.  
+- Why JSON is used with APIs.  
+- Example data you worked with.  
+- Why APIs are often better than connecting directly to databases.  
+- Any problems you had and how you fixed them.
+
+**Goal:** Share your understanding in a clear, reflective blog post.
+
+---
+
+**Video Recap**  
+Make a 4–7 minute video showing:  
+- Quick API intro.  
+- Postman request and JSON response.  
+- Your script running and creating a CSV file.  
+- How the process works step‑by‑step.  
+- Main takeaways and connection to databases.
+
+**Goal:** Create an engaging visual walkthrough of your API work.
+
+---
+
+## Important Tips  
+- Understand the “why” — don’t just copy code; know what it’s doing.  
+- Handle errors — your code should work even if the API doesn’t respond as expected.  
+- Keep API keys private — never post them on GitHub.  
+- Ask for help if you get stuck — APIs can be tricky at first.
