@@ -35,9 +35,7 @@ or
 bash
 Copy
 Edit
-node --version
-
-
+node --version ```
 
 ### 4. Clone a Public GitHub Repo
 
@@ -47,4 +45,3 @@ node --version
 
 ```bash
 git clone [repo-url]
-
