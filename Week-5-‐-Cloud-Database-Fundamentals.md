@@ -70,4 +70,43 @@ Try interactive tutorials (e.g., W3Schools, SQLZoo).
 Main project in PostgreSQL, plus quick demos in SQLite and MongoDB.
 
 **Actions:**  
-- **PostgreSQL (main):** Choose “Book Library” or “Contacts DB.” Design tables and relationships. Write `CREATE TABLE`, `INSERT`, `SELECT` (with `JOIN`s),
+- **PostgreSQL (main):** Choose “Book Library” or “Contacts DB.” Design tables and relationships. Write `CREATE TABLE`, `INSERT`, `SELECT` (with `JOIN`s), `UPDATE`, `DELETE`.  
+- **SQLite demo:** Create `simple_demo.db` with a small table (e.g., Users). Insert and query sample records.  
+- **MongoDB demo:** Create a collection (e.g., `blog_posts`). Insert nested JSON documents with arrays, then query/update/delete.
+
+**Goal:** A complete Postgres project plus simple SQLite and MongoDB demos.
+
+---
+
+## Phase 3: Document and Share
+
+### 6) Put Everything on GitHub  
+- Create a public repo.  
+- Add a detailed README with:  
+  - Postgres project purpose, schema, setup, and SQL scripts.  
+  - SQLite demo instructions and SQL.  
+  - MongoDB setup, example commands, and screenshots.  
+  - A comparison of when to use each database.  
+- Commit often with clear messages.
+
+**Goal:** A well-documented repo showing all three systems.
+
+---
+
+### 7) Write a Short Blog Recap  
+Explain database diversity in your own words.  
+- Compare SQLite, PostgreSQL, and MongoDB (strengths, weaknesses, and use cases).  
+- Show example queries and mention any setup challenges and takeaways.
+
+**Goal:** Show clear understanding and reflection.
+
+---
+
+### 8) Record a 5–8 Minute Video  
+Walk through:  
+- Connecting to Postgres (show schema and a JOIN).  
+- Viewing a table in SQLite.  
+- Browsing documents in MongoDB Compass and running find queries.  
+- Key differences between relational and NoSQL, and how to choose.
+
+**Goal:** An engaging, clear demo of what you built and learned.
