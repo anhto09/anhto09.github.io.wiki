@@ -1,132 +1,73 @@
-# Week 6 – APIs and Integration
+# Week 5 – Databases Introduction
 
-Welcome, Interns! This week, we’ll learn how different applications talk to each other using APIs (Application Programming Interfaces). Think of APIs as invisible bridges that let software share information and work together. If you understand APIs, you’ll understand a big part of how modern software systems connect and exchange data.
-
----
-
-## Theme  
-**Data Exchange + System Interaction**
-
-## Goal  
-Learn how to use public APIs to get data, work with it, and share it.
+Welcome to Week 5 at DBZen!  
+This week, you’ll get a clear, hands-on intro to databases. You won’t just learn how data is stored—you’ll learn why different databases exist and when to use each one. You’ll try two kinds of SQL databases (a simple file-based one and a powerful server-based one) and explore NoSQL with JSON documents. By the end, you’ll understand the core ideas behind today’s data systems.
 
 ---
 
-## Key Ideas  
-- Data is always moving — between systems, services, and apps.  
-- APIs set the rules for how these systems talk to each other.  
-- You’ll learn how to send a request to an API, get a response back, and work with that data.  
-- We’ll use JSON (a standard data format you learned about in Week 5).  
-- You’ll practice with real public APIs and bring data from different sources together.
+## Core Ideas: The Multi-Paradigm World of Data
+
+- Data comes in different shapes: structured, semi-structured, and unstructured. Different data needs different storage.  
+- Three approaches you’ll try:  
+  - **SQLite:** Lightweight, file-based, great for simple apps and local development.  
+  - **PostgreSQL:** Server-based, feature-rich, great for larger apps and strong data integrity.  
+  - **MongoDB (NoSQL):** Document-oriented, flexible, great for JSON-style data.  
+- Right tool for the job: Learn each database’s “sweet spot.”  
+- Different query styles: SQL for relational databases; document queries/APIs for NoSQL.  
+- Setup and care: Practice installing, connecting, and managing each environment.
 
 ---
 
-## Weekly Plan
+## Phase 1: Set up SQL Databases and Learn Basics (Days 1–2)
 
-### Phase 1 – Learn the Basics (Days 1–2)  
+### 1) Install SQLite and PostgreSQL  
+- Install and configure both locally.  
+- Learn the difference: file-based (SQLite) vs server-based (PostgreSQL).
 
-**What is an API?**  
-- Understand what APIs do and why they’re important.  
-- Learn the basics of HTTP methods:  
-  - GET (get data)  
-  - POST (send data)  
-  - PUT (update)  
-  - DELETE (remove)  
-- Learn how requests and responses work, and how JSON fits into this.
+**Actions:**  
+- **SQLite:** Install DB Browser for SQLite. It stores everything in one local file — no server needed.  
+- **PostgreSQL:** Install from the official site. It runs as a service, often includes pgAdmin. Note the superuser password and default port (5432).
 
-**Action:**  
-- Watch or read “What is an API?” resources.  
-- Review Week 5 JSON notes.
-
-**Goal:** Have a clear understanding of how APIs and HTTP work.
+**Goal:** Have both running and understand their basic models.
 
 ---
 
-**Using Postman**  
-- Install Postman (a tool to test APIs).  
-- Try out 1–2 public APIs such as:  
-  - Weather API (needs API key)  
-  - SpaceX API (no key needed)  
-  - PokéAPI (no key needed)  
-- Practice sending GET requests and looking at the JSON data that comes back.  
-- Learn what HTTP status codes mean (e.g., 200 = OK).
+### 2) Learn GUI Tools for SQL  
+Use visual tools to work with your databases.
 
-**Goal:** Be comfortable using Postman to explore and understand API responses.
+**Actions:**  
+- SQLite: Use DB Browser for SQLite.  
+- PostgreSQL: Use pgAdmin or DBeaver (works with both).
+
+**Goal:** Connect, create tables, and run SQL with a GUI.
 
 ---
 
-### Phase 2 – Coding with APIs (Days 3–4)  
+### 3) Learn Basic SQL  
+Focus on the essential commands:  
+`CREATE TABLE`, `INSERT INTO`, `SELECT` (with `WHERE`, `ORDER BY`, `LIMIT`), `UPDATE`, `DELETE FROM`.
 
-**Fetch API Data with Code**  
-- Pick Python (with `requests` library) or JavaScript (with `fetch`).  
-- Choose an API you tested in Postman.  
-- Write code that:  
-  - Sends a GET request.  
-  - Handles the response.  
-  - Reads JSON and turns it into data your program can use.  
-  - Logs important info (e.g., rocket name, launch date).
+**Actions:**  
+Try interactive tutorials (e.g., W3Schools, SQLZoo).
 
-**Goal:** Fetch and read JSON data in your code.
+**Goal:** Write and run basic CRUD queries confidently.
 
 ---
 
-**Save API Data to CSV**  
-- Update your code to pull out specific data (e.g., mission name, launch date, rocket name).  
-- Save that data into a CSV file.  
-  - Python: use the `csv` module.  
-  - JavaScript: write CSV manually or use a library (if allowed).  
-- Add notes on how this could be stored in a database later.
+## Phase 2: NoSQL and a Mini-Project (Days 3–4)
 
-**Goal:** Create a CSV file from API data.
+### 4) Install MongoDB and Learn the Basics  
+- Install MongoDB Community Server and MongoDB Compass (GUI).  
+- Use Compass to connect locally.  
+- Create a database and collection, then practice:  
+  `insertOne`, `find`, `updateOne`, `deleteOne`.
 
----
-
-### Phase 3 – Share Your Work (Day 5)  
-
-**Update GitHub**  
-- Make a new folder in your repo (e.g., `week6_api_integration`).  
-- Add:  
-  - Your code files.  
-  - Screenshots from Postman.  
-  - Example CSV files.  
-  - A README with:  
-    - What the project is about.  
-    - Which APIs you used.  
-    - How to run your code.  
-    - How JSON and CSV work in this project.  
-- Commit regularly with clear messages.
-
-**Goal:** Have a complete, documented GitHub project.
+**Goal:** Run MongoDB locally and perform basic JSON document CRUD.
 
 ---
 
-**Blog Post Recap**  
-Write a post that explains:  
-- What APIs are and why they matter.  
-- Your steps from Postman to code to CSV.  
-- Why JSON is used with APIs.  
-- Example data you worked with.  
-- Why APIs are often better than connecting directly to databases.  
-- Any problems you had and how you fixed them.
+### 5) Build a Small Database Project  
+Main project in PostgreSQL, plus quick demos in SQLite and MongoDB.
 
-**Goal:** Share your understanding in a clear, reflective blog post.
-
----
-
-**Video Recap**  
-Make a 4–7 minute video showing:  
-- Quick API intro.  
-- Postman request and JSON response.  
-- Your script running and creating a CSV file.  
-- How the process works step‑by‑step.  
-- Main takeaways and connection to databases.
-
-**Goal:** Create an engaging visual walkthrough of your API work.
-
----
-
-## Important Tips  
-- Understand the “why” — don’t just copy code; know what it’s doing.  
-- Handle errors — your code should work even if the API doesn’t respond as expected.  
-- Keep API keys private — never post them on GitHub.  
-- Ask for help if you get stuck — APIs can be tricky at first.
+**Actions:**  
+- **PostgreSQL (main):** Choose “Book Library” or “Contacts DB.” Design tables and relationships. Write `CREATE TABLE`, `INSERT`, `SELECT` (with `JOIN`s),
