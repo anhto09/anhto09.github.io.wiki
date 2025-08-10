@@ -10,8 +10,6 @@
 This week, we will set up the tools that most modern developers use every day.  
 By the end of the week, you will have a working coding environment and know the basics of Git, the tool for tracking changes in your code.
 
-Don’t worry if this is new — we’ll go step-by-step.
-
 ---
 
 ## Weekly Plan
