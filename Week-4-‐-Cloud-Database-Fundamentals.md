@@ -55,4 +55,18 @@ Using the newly installed CLIs, try commands that simulate operations without cr
 #### AWS:
 - Example:  
   ```bash
-  aws s3api list-buckets
+  aws s3api list-bucket
+
+ #### Azure: 
+- Try commands like:
+
+```bash
+Copy
+Edit
+az group list
+az account show
+az group create --name myResourceGroup --location eastus --no-wait --debug
+(Debug shows API calls but does not create resources unless confirmed.)
+
+GCP:
+
