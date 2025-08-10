@@ -45,31 +45,3 @@ Each task should take approximately **1 hour**. Pace yourself — your goal is p
   aws --version
   az --version
   gcloud --version
-5. Explore "Dry-Run" Deployments (No Billable Services)
-Using the installed CLIs, try commands that simulate or query resources without deploying billable services:
-
-AWS
-
-bash
-Copy
-Edit
-aws s3api list-buckets
-aws ec2 describe-regions
-(Note: --dry-run is not universally supported.)
-
-Azure
-
-bash
-Copy
-Edit
-az group list
-az account show
-az group create --name myResourceGroup --location eastus --no-wait --debug
-GCP
-
-bash
-Copy
-Edit
-gcloud compute instances create --dry-run
-Goal: Get comfortable with CLI syntax and interacting with cloud services without spending money.
-
