@@ -1,7 +1,4 @@
-Week 9 – Dashboards & Reporting
-📢 Welcome
 
-Hello Interns,
 
 Welcome to Week 9 at DBZen! Having mastered the art of extracting and organizing data, this week we turn our attention to its ultimate purpose: insight. You’ll learn to transform raw data into compelling visual stories using dashboards and reports — a key skill for communicating value in any business.
 
