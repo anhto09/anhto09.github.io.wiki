@@ -1,11 +1,10 @@
-# Week 9: Dashboards & Reporting
 
 **Theme:** Turning Data into Visual Stories  
 **Main Goal:** Learn how to take raw data and turn it into clear, useful insights using charts, graphs, and dashboards.
 
 ---
 
-## 🧘 DBZEN Focus: Telling Stories with Data
+## DBZEN Focus: Telling Stories with Data
 
 This week is all about helping your data "speak." Instead of just looking at numbers, you’ll learn how to turn them into visuals that tell a story and help people make smart decisions.
 
@@ -17,7 +16,7 @@ This week is all about helping your data "speak." Instead of just looking at num
 
 ---
 
-## 📊 Phase 1: Getting Started with Visualization (Days 1–2)
+## Phase 1: Getting Started with Visualization (Days 1–2)
 
 ### 1. Learn the Basics of Dashboards and Reporting
 - **What You’ll Do:** Understand what dashboards are and why they matter.  
@@ -37,7 +36,7 @@ This week is all about helping your data "speak." Instead of just looking at num
 
 ---
 
-## 📈 Phase 2: Building Dashboards (Days 3–5)
+## Phase 2: Building Dashboards (Days 3–5)
 
 ### 1. Import and Clean Your Data
 - **What You’ll Do:** Use data collected in earlier weeks.  
@@ -65,7 +64,7 @@ This week is all about helping your data "speak." Instead of just looking at num
 
 ---
 
-## 📤 Phase 3: Share Your Work & Reflect (Days 6–7)
+## Phase 3: Share Your Work & Reflect (Days 6–7)
 
 ### 1. Add Your Dashboards to GitHub Wiki
 - **What You’ll Do:** Document your dashboards for others to see.  
