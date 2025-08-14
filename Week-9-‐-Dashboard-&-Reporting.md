@@ -1,89 +1,94 @@
+# Week 9: Dashboards & Reporting
 
-**Theme:** Data Visualization & Storytelling  
-**Goal:** Learn to turn raw data into actionable insights through effective visualizations.
-
----
-
-## DBZEN Intro: The Narrative of Insight
-
-This week focuses on giving your data a voice through visual storytelling:
-
-- **Data with a Purpose:** Raw numbers are just data points; visualizations turn them into stories that drive decisions.  
-- **Build Bridges of Understanding:** Dashboards help stakeholders quickly understand trends and performance.  
-- **Zenith of Clarity:** Use charts and graphs to simplify complex information.  
-- **Empowerment Through Storytelling:** Good reporting helps others make smart decisions—making you a valuable contributor.  
-- **Navigating the Future:** Dashboards track progress, reveal opportunities, and guide future actions.
+**Theme:** Turning Data into Visual Stories  
+**Main Goal:** Learn how to take raw data and turn it into clear, useful insights using charts, graphs, and dashboards.
 
 ---
 
-##  Phase 1: Foundation in Visualization (Days 1–2)
+## 🧘 DBZEN Focus: Telling Stories with Data
 
-### 1. Introduction to Dashboards & Reporting
-- **Task:** Learn the basics of dashboards and data storytelling.  
-- **Action:** Read articles such as:
-  - *What is a dashboard?*  
-  - *Why data storytelling matters*  
-  - *Best practices for charting data*  
-- **Goal:** Understand why visualizing data is a key skill.
+This week is all about helping your data "speak." Instead of just looking at numbers, you’ll learn how to turn them into visuals that tell a story and help people make smart decisions.
 
-### 2. Google Sheets for Simple Dashboards
-- **Task:** Learn how to build charts and dashboards in Google Sheets.  
-- **Action:** Practice:
-  - Data entry  
-  - Basic formulas (SUM, AVERAGE)  
-  - Chart types (bar, line, pie, etc.)  
-- **Goal:** Be confident using Google Sheets to visualize small datasets.
+- **Data with a Purpose:** Numbers alone don’t mean much. Charts and graphs reveal patterns, trends, and important facts that help people take action.  
+- **Build Bridges of Understanding:** Dashboards help others quickly understand what’s going on and share insights with teammates, managers, or clients.  
+- **Zenith of Clarity:** The best dashboards are simple and clear, making complex data easy to understand.  
+- **Empowerment Through Storytelling:** Good reports help others make smart choices, adding real value to a business.  
+- **Navigating the Future:** Dashboards track progress, spot opportunities, and guide planning.
 
 ---
 
-##  Phase 2: Data to Dashboards (Days 3–5)
+## 📊 Phase 1: Getting Started with Visualization (Days 1–2)
 
-### 1. Import & Prepare Your Data
-- **Task:** Use past data from Week 5 or Week 6.  
-- **Action:**
-  - Import your CSV file into Google Sheets  
-  - Clean and organize the data for charting  
-- **Goal:** A clean dataset ready for visualization.
+### 1. Learn the Basics of Dashboards and Reporting
+- **What You’ll Do:** Understand what dashboards are and why they matter.  
+- **How to Do It:** Read beginner-friendly articles like:
+  - *What is a Dashboard?*  
+  - *Why Data Storytelling Matters*  
+  - *Best Practices for Creating Charts*  
+- **Why It’s Important:** Builds a foundation for turning data into visuals that help people make better decisions.
 
-### 2. Create Charts and Visualizations
-- **Task:** Build at least 3 charts that tell a story.  
-- **Action:**
-  - Create a line graph, pie chart, and bar chart  
-  - Use clear titles and labels  
-- **Goal:** A small dashboard that gives clear insights.
+### 2. Practice in Google Sheets
+- **What You’ll Do:** Learn to make simple dashboards using Google Sheets.  
+- **How to Do It:**
+  - Enter data into a spreadsheet  
+  - Use basic formulas like SUM and AVERAGE  
+  - Try different chart types: bar charts, line graphs, pie charts  
+- **Why It’s Important:** Helps you get comfortable organizing and visualizing small datasets.
 
-### 3. Explore Advanced Tools (Power BI or Looker Studio)
-- **Task:** Try a more powerful dashboard tool.  
-- **Action:**
+---
+
+## 📈 Phase 2: Building Dashboards (Days 3–5)
+
+### 1. Import and Clean Your Data
+- **What You’ll Do:** Use data collected in earlier weeks.  
+- **How to Do It:**
+  - Open your CSV file from Week 6 or database project from Week 5  
+  - Import into Google Sheets  
+  - Clean the data (remove duplicates, fix formatting, etc.)  
+- **Why It’s Important:** Clean data is necessary for accurate and useful charts.
+
+### 2. Create Charts That Tell a Story
+- **What You’ll Do:** Build at least three charts that show insights.  
+- **How to Do It:**
+  - Line graph to show changes over time  
+  - Pie chart to show proportions  
+  - Bar chart to compare values  
+  - Add clear titles and labels  
+- **Why It’s Important:** These charts form a mini-dashboard to quickly convey insights.
+
+### 3. Try Advanced Dashboard Tools
+- **What You’ll Do:** Explore professional dashboard tools.  
+- **How to Do It:**
   - **Option A:** Download Power BI and follow a beginner tutorial  
-  - **Option B:** Use Looker Studio and connect it to your Google Sheet  
-- **Goal:** Understand how professional tools enhance data storytelling.
+  - **Option B:** Use Looker Studio (formerly Google Data Studio) and connect it to your Google Sheet  
+- **Why It’s Important:** Professional tools offer more features, flexibility, and are widely used in the industry.
 
 ---
 
-##  Phase 3: Sharing and Reflection (Days 6–7)
+## 📤 Phase 3: Share Your Work & Reflect (Days 6–7)
 
-### 1. Update GitHub Wiki with Dashboard Screenshots
-- **Task:** Add your dashboards to your Week 8 documentation.  
-- **Action:**
-  - Take screenshots of dashboards in Google Sheets and Power BI/Looker Studio  
-  - Create a new wiki page explaining the insights  
-- **Goal:** A well-documented showcase of your visualization work.
+### 1. Add Your Dashboards to GitHub Wiki
+- **What You’ll Do:** Document your dashboards for others to see.  
+- **How to Do It:**
+  - Take screenshots of your dashboards in Google Sheets and Power BI/Looker Studio  
+  - Create a new wiki page  
+  - Write a short explanation of each chart and the insights discovered  
+- **Why It’s Important:** Shows your progress and builds a portfolio of skills.
 
-### 2. Blog Post Recap
-- **Task:** Write a blog post summarizing your learning.  
-- **Content Ideas:**
-  - Why dashboards matter  
-  - Your journey from raw data to visualization  
-  - A key insight you discovered  
-  - Comparing Google Sheets with Power BI or Looker Studio  
-- **Goal:** A clear, thoughtful blog post showing your understanding.
+### 2. Write a Blog Post Recap
+- **What You’ll Do:** Summarize your learning.  
+- **What to Include:**
+  - Why dashboards and data storytelling are important  
+  - How you turned raw data into visuals  
+  - One interesting insight you discovered  
+  - Thoughts on Google Sheets vs. Power BI/Looker Studio  
+- **Why It’s Important:** Writing helps you reflect and communicate your learning clearly.
 
-### 3. Video Recap
-- **Task:** Record a 4–7 minute video showing your work.  
-- **Content Ideas:**
-  - Intro to data visualization  
-  - Walkthrough of your Google Sheets dashboard  
-  - Quick demo of Power BI or Looker Studio  
-  - Key takeaways: how visuals changed your view of the data  
-- **Goal:** A clear and engaging video that highlights your hands-on experience.
+### 3. Record a Video Recap
+- **What You’ll Do:** Create a 4–7 minute video showing your work.  
+- **What to Include:**
+  - Intro about why data visualization matters  
+  - Screen share of Google Sheets dashboard  
+  - Brief look at Power BI or Looker Studio dashboard  
+  - Main takeaways: how visuals changed your understanding  
+- **Why It’s Important:** Videos allow you to share work and explain your thinking in an engaging way.
