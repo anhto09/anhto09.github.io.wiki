@@ -1,142 +1,90 @@
-
-
-Welcome to Week 9 at DBZen! Having mastered the art of extracting and organizing data, this week we turn our attention to its ultimate purpose: insight. You’ll learn to transform raw data into compelling visual stories using dashboards and reports — a key skill for communicating value in any business.
-
-🎯 Theme & Goal
-
-Theme: Data Visualization & Storytelling
-
-Goal: Learn to turn raw data into actionable insight through effective visualization.
-
-🧠 DBZen Intro: The Narrative of Insight
-
-This week’s DBZen focus is on giving your data a voice:
-
-Data with a Purpose: Raw numbers are just data points; a visualization is a narrative that drives decisions.
-
-Build Bridges of Understanding: Dashboards connect the data to the stakeholders, making trends and performance easy to grasp.
-
-Zenith of Clarity: The ultimate goal of a dashboard is clarity — use charts and graphs to simplify complex information.
-
-Empowerment Through Storytelling: Effective reporting empowers data-driven decisions, elevating a developer into a business contributor.
-
-Navigating the Future: Dashboards are living tools to track progress, spot opportunities, and guide the way forward.
-
-📅 Phase 1 – Foundation in Visualization (Days 1–2)
-1. Introduction to Dashboards & Reporting
-
-Task: Understand the core concepts of data visualization, dashboards, and reporting.
-
-Action: Read introductory articles on:
-
-What is a dashboard?
-
-The importance of data storytelling
-
-Best practices for charting data
-
-Goal: Gain a solid conceptual understanding of why turning data into visuals is critical.
-
-2. Google Sheets for Simple Dashboards
-
-Task: Learn the basics of creating charts and dashboards in Google Sheets.
-
-Action:
-
-Familiarize yourself with the interface
-
-Practice data entry and basic formulas (SUM, AVERAGE)
-
-Explore chart types (bar, line, pie, etc.)
-
-Goal: Be proficient in using Google Sheets to organize and visualize small datasets.
-
-📅 Phase 2 – Data to Dashboards (Days 3–5)
-1. Import & Prepare Your Data
-
-Task: Use data from previous weeks.
-
-Action:
-
-Import CSV from Week 6 API call or Week 5 database project into Google Sheets
-
-Clean and organize the dataset for charting
-
-Goal: Have a clean dataset ready for visualization.
-
-2. Create Charts & Visualizations
-
-Task: Build at least three charts that tell a story.
-
-Action:
-
-Create charts (e.g., line graph, pie chart, bar chart)
-
-Use clear titles and labels
-
-Goal: Have a functional Google Sheets dashboard providing clear insights.
-
-3. Explore Advanced Tools (Power BI or Looker Studio)
-
-Task: Try a professional dashboarding tool.
-
-Action:
-
-Option A: Download Power BI Desktop and follow a beginner tutorial
-
-Option B: Use Looker Studio, connect to Google Sheets, and create a dashboard
-
-Goal: Understand and use the capabilities of an advanced dashboard tool.
-
-📅 Phase 3 – Sharing & Reflection (Days 6–7)
-1. Update GitHub Wiki with Dashboard Screenshots
-
-Task: Add your dashboards to Week 8 documentation.
-
-Action:
-
-Take screenshots from Google Sheets and Power BI/Looker Studio
-
-Add to your wiki with explanations of the insights
-
-Goal: Showcase your visualization work in your wiki.
-
-2. Blog Post Recap
-
-Task: Write a blog post summarizing your learning.
-
-Content Ideas:
-
-Importance of dashboards and storytelling
-
-Your journey from raw data to visualization
-
-A key insight you discovered
-
-Differences between Google Sheets and Power BI/Looker Studio
-
-Goal: Publish a well-structured blog post demonstrating your understanding.
-
-3. Video Recap
-
-Task: Record a 4–7 minute video demonstrating your work.
-
-Content Ideas:
-
-Intro on the power of data visualization
-
-Walkthrough of your Google Sheets dashboard
-
-Quick look at your advanced tool dashboard
-
-Key takeaways from visualizing data
-
-Goal: Create an engaging, clear demonstration video.
-
-📌 Notes for the Week
-
-Focus on the Story: Every visualization should have a purpose.
-
-Clarity over Complexity: Simple charts beat complex, confusing ones.
-
-Ask Questions: Data visualization blends art and science — get feedback.
+# Week 9: Dashboards + Reporting
+
+**Theme:** Data Visualization & Storytelling  
+**Goal:** Learn to turn raw data into actionable insights through effective visualizations.
+
+---
+
+## 🧘 DBZEN Intro: The Narrative of Insight
+
+This week focuses on giving your data a voice through visual storytelling:
+
+- **Data with a Purpose:** Raw numbers are just data points; visualizations turn them into stories that drive decisions.  
+- **Build Bridges of Understanding:** Dashboards help stakeholders quickly understand trends and performance.  
+- **Zenith of Clarity:** Use charts and graphs to simplify complex information.  
+- **Empowerment Through Storytelling:** Good reporting helps others make smart decisions—making you a valuable contributor.  
+- **Navigating the Future:** Dashboards track progress, reveal opportunities, and guide future actions.
+
+---
+
+## 📊 Phase 1: Foundation in Visualization (Days 1–2)
+
+### 1. Introduction to Dashboards & Reporting
+- **Task:** Learn the basics of dashboards and data storytelling.  
+- **Action:** Read articles such as:
+  - *What is a dashboard?*  
+  - *Why data storytelling matters*  
+  - *Best practices for charting data*  
+- **Goal:** Understand why visualizing data is a key skill.
+
+### 2. Google Sheets for Simple Dashboards
+- **Task:** Learn how to build charts and dashboards in Google Sheets.  
+- **Action:** Practice:
+  - Data entry  
+  - Basic formulas (SUM, AVERAGE)  
+  - Chart types (bar, line, pie, etc.)  
+- **Goal:** Be confident using Google Sheets to visualize small datasets.
+
+---
+
+## 📈 Phase 2: Data to Dashboards (Days 3–5)
+
+### 1. Import & Prepare Your Data
+- **Task:** Use past data from Week 5 or Week 6.  
+- **Action:**
+  - Import your CSV file into Google Sheets  
+  - Clean and organize the data for charting  
+- **Goal:** A clean dataset ready for visualization.
+
+### 2. Create Charts and Visualizations
+- **Task:** Build at least 3 charts that tell a story.  
+- **Action:**
+  - Create a line graph, pie chart, and bar chart  
+  - Use clear titles and labels  
+- **Goal:** A small dashboard that gives clear insights.
+
+### 3. Explore Advanced Tools (Power BI or Looker Studio)
+- **Task:** Try a more powerful dashboard tool.  
+- **Action:**
+  - **Option A:** Download Power BI and follow a beginner tutorial  
+  - **Option B:** Use Looker Studio and connect it to your Google Sheet  
+- **Goal:** Understand how professional tools enhance data storytelling.
+
+---
+
+## 📤 Phase 3: Sharing and Reflection (Days 6–7)
+
+### 1. Update GitHub Wiki with Dashboard Screenshots
+- **Task:** Add your dashboards to your Week 8 documentation.  
+- **Action:**
+  - Take screenshots of dashboards in Google Sheets and Power BI/Looker Studio  
+  - Create a new wiki page explaining the insights  
+- **Goal:** A well-documented showcase of your visualization work.
+
+### 2. Blog Post Recap
+- **Task:** Write a blog post summarizing your learning.  
+- **Content Ideas:**
+  - Why dashboards matter  
+  - Your journey from raw data to visualization  
+  - A key insight you discovered  
+  - Comparing Google Sheets with Power BI or Looker Studio  
+- **Goal:** A clear, thoughtful blog post showing your understanding.
+
+### 3. Video Recap
+- **Task:** Record a 4–7 minute video showing your work.  
+- **Content Ideas:**
+  - Intro to data visualization  
+  - Walkthrough of your Google Sheets dashboard  
+  - Quick demo of Power BI or Looker Studio  
+  - Key takeaways: how visuals changed your view of the data  
+- **Goal:** A clear and engaging video that highlights your hands-on experience.
