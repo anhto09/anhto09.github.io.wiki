@@ -1,11 +1,10 @@
-# Week 9: Dashboards + Reporting
 
 **Theme:** Data Visualization & Storytelling  
 **Goal:** Learn to turn raw data into actionable insights through effective visualizations.
 
 ---
 
-## 🧘 DBZEN Intro: The Narrative of Insight
+## DBZEN Intro: The Narrative of Insight
 
 This week focuses on giving your data a voice through visual storytelling:
 
@@ -17,7 +16,7 @@ This week focuses on giving your data a voice through visual storytelling:
 
 ---
 
-## 📊 Phase 1: Foundation in Visualization (Days 1–2)
+##  Phase 1: Foundation in Visualization (Days 1–2)
 
 ### 1. Introduction to Dashboards & Reporting
 - **Task:** Learn the basics of dashboards and data storytelling.  
@@ -37,7 +36,7 @@ This week focuses on giving your data a voice through visual storytelling:
 
 ---
 
-## 📈 Phase 2: Data to Dashboards (Days 3–5)
+##  Phase 2: Data to Dashboards (Days 3–5)
 
 ### 1. Import & Prepare Your Data
 - **Task:** Use past data from Week 5 or Week 6.  
@@ -62,7 +61,7 @@ This week focuses on giving your data a voice through visual storytelling:
 
 ---
 
-## 📤 Phase 3: Sharing and Reflection (Days 6–7)
+##  Phase 3: Sharing and Reflection (Days 6–7)
 
 ### 1. Update GitHub Wiki with Dashboard Screenshots
 - **Task:** Add your dashboards to your Week 8 documentation.  
