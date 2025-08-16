@@ -11,4 +11,8 @@ The chart is so hard to read, different metrics (percentages, prices, trillion i
 
 <img width="764" height="430" alt="image" src="https://github.com/user-attachments/assets/870df1d8-80a1-444c-8307-beb95dcb0492" />
 
+* The chart has several categories labeled 0%. Having many thin 0% wedges makes the chat harder to read.
+* Overlapping labels. 
+
+
 
