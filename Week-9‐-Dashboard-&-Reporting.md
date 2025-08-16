@@ -3,6 +3,9 @@
 1. Market Cap Dominates the Chart (red line)
 * Bitcoin shows a huge spike in Market Cap compared to others.
 * This makes the red line peak extremely high and the rest look very small
-2. 
+2. 24h change % and Current Price (blue line)
+* These are very small numbers compared to Market Cap, so the blue line looks flat.
+* Mixing percentages, prices, and market caps in one chart make it hard to compare 
+The chart is so hard to read, different metrics (percentages, prices, trillion in market cap) are plotted on the same  Y-axis, which distorts the view. Market cap is so large that it overshadows other measures 
 
 
