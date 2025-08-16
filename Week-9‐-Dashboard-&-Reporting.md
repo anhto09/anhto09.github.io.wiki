@@ -10,6 +10,7 @@ The chart is so hard to read, different metrics (percentages, prices, trillion i
 
 
 <img width="764" height="430" alt="image" src="https://github.com/user-attachments/assets/870df1d8-80a1-444c-8307-beb95dcb0492" />
-"QT" labels
-* The chart lables say "QT" for many slices 
+
+
+* The chart labels say "QT" for many slices 
 * This label looks messy
