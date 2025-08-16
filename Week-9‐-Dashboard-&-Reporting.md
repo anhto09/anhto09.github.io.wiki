@@ -9,3 +9,7 @@
 The chart is so hard to read, different metrics (percentages, prices, trillion in market cap) are plotted on the same  Y-axis, which distorts the view. Market cap is so large that it overshadows other measures 
 
 
+<img width="764" height="430" alt="image" src="https://github.com/user-attachments/assets/870df1d8-80a1-444c-8307-beb95dcb0492" />
+"QT" labels
+* The chart lables say "QT" for many slices 
+* This label looks messy
