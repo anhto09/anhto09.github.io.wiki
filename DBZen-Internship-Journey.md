@@ -26,7 +26,7 @@ Each week includes:
 
 - [Week 1 – Building My Personal Brand & Setting Up Technical Profiles](Week-1-‐-Building-My-Personal-Brand-Setting-Up-Technical-Profiles)  
 - [Week 2 – Development Environment Setup](Week-2-‐-Development-Environment-Setup)  
-- [Week 3 – Programming Basics](Week-3-Programming-Basics)  
+- [Week 3 – Programming Basics](Week-3-Programming-Basics](Week-03-‐-Programming-Basics)  
 - [Week 4-5 – Cloud & Database Fundamentals](Week-4-5-Cloud-Database-Fundamentals)  
 - [Week 6 – APIs and Data Integration](Week-6-APIs-and-Data-Integration)  
 - [Week 7 – DevOps: Docker and CI/CD](Week-7-DevOps-Docker-and-CI-CD)  
