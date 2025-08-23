@@ -33,7 +33,7 @@ Each week includes:
 - [Week 7 – DevOps: Docker and CI/CD](Week-07-DevOps-Docker-and-CI-CD)  
 - [Week 8 – Documentation and Wiki Creation](Week-08-Documentation-and-Wiki-Creation) 
 - [Week 9 – Dashboard & Reporting](Week-09-‐-Dashboard-&-Reporting) 
-- [Week 10 – Identity & Security Basics)
+- [Week 10 – Identity & Security Basics](Week-10-‐-Identity-&-Security-Basics)
 - [Week 11 – tbd](Week-11-tbd)
 - [Week 12 – tbd](Week-12-tbd)
 
