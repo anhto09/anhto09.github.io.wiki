@@ -28,7 +28,7 @@ Each week includes:
 - [Week 2 – Development Environment Setup](Week-2-‐-Development-Environment-Setup)  
 - [Week 3 – Programming Basics](Week-03-‐-Programming-Basics)  
 - [Week 4 – Cloud & Database Fundamentals](Week-04-‐-Cloud-Database-Fundamentals)  
-- [Week 5 – Cloud & Database Fundamentals](Week-04-‐-Cloud-Database-Fundamentals)  
+- [Week 5 – Intro-to-Databases-(Local-&-NoSQL](Week-05-‐-Intro-to-Databases-(Local-&-NoSQL))  
 - [Week 6 – APIs and Data Integration](Week-6-APIs-and-Data-Integration)  
 - [Week 7 – DevOps: Docker and CI/CD](Week-7-DevOps-Docker-and-CI-CD)  
 - [Week 8 – Documentation and Wiki Creation](Week-8-Documentation-and-Wiki-Creation) 
