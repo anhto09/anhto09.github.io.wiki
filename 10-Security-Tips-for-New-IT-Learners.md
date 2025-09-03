@@ -1,5 +1,5 @@
-###10 Security Tips 
- 10 Security Tips for New IT Learners 
+
+
 
  1. Don’t Trust User Input 
 * Always check and clean (validate) the data users enter.  
