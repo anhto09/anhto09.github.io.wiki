@@ -8,7 +8,7 @@ Welcome to Week 4 at DBZen! This week, we're shifting our focus to the foundatio
 
 ## WEEKLY TASK PLAN
 
-### ☁️ Theme: Cloud Awareness (no spend)  
+### Theme: Cloud Awareness (no spend)  
 **Goal:** Understand what cloud is, explore UI + CLI.
 
 ---
