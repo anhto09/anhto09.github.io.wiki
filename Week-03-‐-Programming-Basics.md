@@ -1,4 +1,4 @@
-# Internship Program: Week 3 - Intro to Programming & Command Line
+Week 3 - Intro to Programming & Command Line
 
 **Theme:** Developer Mindset  
 **Goal:** Explore logic, scripting, and problem-solving
